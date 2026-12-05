@@ -10,7 +10,7 @@
 
 I'm **Carl Emmanuel Cruda** (also known as **CaptainCruda25**), a graduate of **Cavite State University – Naic** and an aspiring **Software Engineer**. I’m passionate about building clean, functional applications and continuously deepening my understanding of modern software development.
 
-- 💼 **Open to work:** Currently looking for part-time opportunities.
+- 💼 **Open to work:** Currently looking for full-time opportunities.
 - 🌍 **Networking:** Looking to connect with professionals in **Web Development, Desktop Development, UI/UX Design, and Cybersecurity**—especially in **Japan** or internationally.
 - 🌱 **Currently focusing on:** Full-stack web development (**HTML, CSS, JS, PHP, MySQL**) and desktop development with **Python**.
 - 💬 **Ask me about:** Web Development and UI/UX Design.
