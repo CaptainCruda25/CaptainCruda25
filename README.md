@@ -31,9 +31,5 @@ I'm **Carl Emmanuel Cruda** (also known as **CaptainCruda25**), a graduate of **
 
 ---
 
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=CaptainCruda25&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CaptainCruda25&layout=compact&theme=tokyonight)
 
 ![Profile Views](https://visitor-badge.laobi.icu/badge?page_id=CaptainCruda25.CaptainCruda25)
