@@ -12,7 +12,7 @@ I'm **Carl Emmanuel Cruda** (also known as **CaptainCruda25**), a graduate of **
 
 - 💼 **Open to work:** Currently looking for full-time opportunities.
 - 🌍 **Networking:** Looking to connect with professionals in **Web Development, Desktop Development, UI/UX Design, and Cybersecurity**—especially in **Japan** or internationally.
-- 🌱 **Currently focusing on:** Full-stack web development (**HTML, CSS, JS, PHP, MySQL**) and desktop development with **Python**.
+- 🌱 **Currently focusing on:** Full-stack web development (**HTML, CSS, JS, REACT,PHP, MySQL**) and desktop development with **Python**.
 - 💬 **Ask me about:** Web Development and UI/UX Design.
 - 🎵 **Fun fact:** When I'm not coding, you'll probably find me immersed in music.
 
