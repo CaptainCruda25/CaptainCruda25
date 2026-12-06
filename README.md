@@ -38,6 +38,4 @@ I'm **Carl Emmanuel Cruda** (also known as **CaptainCruda25**), a **BS Computer 
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=CaptainCruda25&theme=tokyonight)
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=CaptainCruda25&theme=tokyo-night)
-
 ![Profile Views](https://komarev.com/ghpvc/?username=CaptainCruda25&style=for-the-badge&color=49F707)
